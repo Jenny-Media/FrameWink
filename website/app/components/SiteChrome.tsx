@@ -44,6 +44,11 @@ export function SiteHeader() {
           <span className="visually-hidden theme-light-label">Switch to dark theme</span>
           <span className="visually-hidden theme-dark-label">Switch to light theme</span>
         </button>
+      <details className="navigation-fallback" suppressHydrationWarning>
+        <summary aria-label="Menu" aria-controls="mobile-navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </summary>
+      </details>
       <div className="mobile-panel" id="mobile-navigation">
         <nav aria-label="Main navigation"><HeaderLinks /></nav>
       </div>
