@@ -1176,3 +1176,29 @@ h1 {
 .site-header[data-header-measuring] > .desktop-nav { display: flex !important; position: absolute; width: max-content; max-width: none; opacity: 0; pointer-events: none; flex-direction: row; flex-wrap: nowrap; }
 .site-header[data-header-measuring] .desktop-nav a,
 .site-header[data-header-measuring] .desktop-nav .nav-links { white-space: nowrap; flex-wrap: nowrap; }
+
+/* Native disclosure stays usable while the menu controller is unavailable. */
+.navigation-fallback { display: none; }
+@supports selector(:has(*)) {
+  @media (max-width: 900px) {
+    .site-header:not([data-header-compact]) > .navigation-fallback { display: block; grid-column: 2; grid-row: 1; margin: 0; padding: 0; border: 0; background: transparent; }
+    .site-header:not([data-header-compact]) > .navigation-fallback > summary {
+      display: grid;
+      place-items: center;
+      box-sizing: border-box;
+      width: 44px;
+      height: 44px;
+      min-height: 44px;
+      padding: 0;
+      list-style: none;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--paper);
+      cursor: pointer;
+    }
+    .navigation-fallback > summary::after { content: none; }
+    .navigation-fallback > summary::-webkit-details-marker { display: none; }
+    .site-header:not([data-header-compact]):has(> .navigation-fallback:not([open])) > .mobile-panel { display: none; }
+  }
+}
