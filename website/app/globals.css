@@ -1176,3 +1176,8 @@ h1 {
 .site-header[data-header-measuring] > .desktop-nav { display: flex !important; position: absolute; width: max-content; max-width: none; opacity: 0; pointer-events: none; flex-direction: row; flex-wrap: nowrap; }
 .site-header[data-header-measuring] .desktop-nav a,
 .site-header[data-header-measuring] .desktop-nav .nav-links { white-space: nowrap; flex-wrap: nowrap; }
+
+/* The static mobile header uses the same height as the hydrated closed menu. */
+@media (max-width: 900px) and (scripting: enabled) {
+  .site-header:not([data-header-compact]) .mobile-panel { display: none; }
+}
