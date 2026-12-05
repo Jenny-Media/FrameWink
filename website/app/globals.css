@@ -67,6 +67,9 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
+/* The mobile menu can collapse during an animated scroll on page load. */
+html:has(#plans-heading:target) { scroll-behavior: auto; }
+
 body {
   margin: 0;
   background: var(--paper);
@@ -809,6 +812,7 @@ h1 {
 }
 
 .plans-section .centered-heading > p:last-child { color: rgb(255 255 255 / 60%); }
+#plans-heading:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
 .plan-grid {
   align-items: start;

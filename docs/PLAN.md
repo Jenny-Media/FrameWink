@@ -3652,3 +3652,16 @@ physical-device action, merge, App Review submission or production publication
 occurred. Owned capture Simulators were shut down with data retained.
 Active-work estimate: approximately 0.6 hours, excluding unattended capture and
 render time. Existing runtime/SDK warnings and future distribution checks remain.
+
+### Website pricing navigation — 2026-12-04
+
+The shared desktop and mobile headers use native fragment navigation to reach
+the Free Smart Reel and Lifetime comparison at `/#plans-heading`. Website lint,
+41 website tests, and the production build passed. In Chrome and WebKit,
+activating Pricing from the homepage or Support scrolls to and focuses the
+heading, including when the starting URL has a query string. The next Tab
+reaches the App Store link. The fragment also works with JavaScript disabled.
+
+Pricing now scrolls immediately so the mobile menu can collapse without sending
+the focused heading above the viewport. The local Chrome and WebKit checks passed
+at phone and desktop widths, including a delayed-script run from Support.
