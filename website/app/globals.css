@@ -67,6 +67,9 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
+/* The mobile menu can collapse during an animated scroll on page load. */
+html:has(#plans-heading:target) { scroll-behavior: auto; }
+
 body {
   margin: 0;
   background: var(--paper);

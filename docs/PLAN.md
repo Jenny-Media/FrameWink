@@ -3661,3 +3661,7 @@ the Free Smart Reel and Lifetime comparison at `/#plans-heading`. Website lint,
 activating Pricing from the homepage or Support scrolls to and focuses the
 heading, including when the starting URL has a query string. The next Tab
 reaches the App Store link. The fragment also works with JavaScript disabled.
+
+Pricing now scrolls immediately so the mobile menu can collapse without sending
+the focused heading above the viewport. The local Chrome and WebKit checks passed
+at phone and desktop widths, including a delayed-script run from Support.
