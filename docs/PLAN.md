@@ -3655,7 +3655,9 @@ render time. Existing runtime/SDK warnings and future distribution checks remain
 
 ### Website pricing navigation — 2026-12-04
 
-The shared desktop and mobile headers link to the Free Smart Reel and Lifetime
-comparison at `/#plans-heading`. The destination also accepts keyboard focus.
-Website lint, 41 website tests, and the production build passed. Chrome and
-WebKit verified the link on desktop, in the mobile menu, and with JavaScript disabled.
+The shared desktop and mobile headers use native fragment navigation to reach
+the Free Smart Reel and Lifetime comparison at `/#plans-heading`. Website lint,
+41 website tests, and the production build passed. In Chrome and WebKit,
+activating Pricing from the homepage or Support scrolls to and focuses the
+heading, including when the starting URL has a query string. The next Tab
+reaches the App Store link. The fragment also works with JavaScript disabled.

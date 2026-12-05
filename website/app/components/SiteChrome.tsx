@@ -8,7 +8,8 @@ function HeaderLinks() {
   return (
     <>
         <Link className="features-link" href="/#features">Features</Link>
-        <Link href="/#plans-heading">Pricing</Link>
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- Preserve native fragment scrolling and keyboard focus. */}
+        <a href="/#plans-heading">Pricing</a>
         <ActiveNavLink href="/privacy">Privacy</ActiveNavLink>
         <ActiveNavLink href="/support">Support</ActiveNavLink>
         <a className="review-pill" href={appStoreURL}>Download</a>
