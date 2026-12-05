@@ -284,7 +284,7 @@ export default function Home() {
       <section className="plans-section" aria-labelledby="plans-heading">
         <div className="section-heading centered-heading">
           <p className="section-kicker">Useful before you pay</p>
-          <h2 id="plans-heading">Start free. Upgrade once.</h2>
+          <h2 id="plans-heading" tabIndex={-1}>Start free. Upgrade once.</h2>
           <p>No subscription, countdown, advertising, or watermark.</p>
         </div>
         <div className="plan-grid">

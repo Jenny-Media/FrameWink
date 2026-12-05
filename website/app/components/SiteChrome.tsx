@@ -8,6 +8,7 @@ function HeaderLinks() {
   return (
     <>
         <Link className="features-link" href="/#features">Features</Link>
+        <Link href="/#plans-heading">Pricing</Link>
         <ActiveNavLink href="/privacy">Privacy</ActiveNavLink>
         <ActiveNavLink href="/support">Support</ActiveNavLink>
         <a className="review-pill" href={appStoreURL}>Download</a>

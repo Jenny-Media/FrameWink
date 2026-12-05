@@ -3652,3 +3652,10 @@ physical-device action, merge, App Review submission or production publication
 occurred. Owned capture Simulators were shut down with data retained.
 Active-work estimate: approximately 0.6 hours, excluding unattended capture and
 render time. Existing runtime/SDK warnings and future distribution checks remain.
+
+### Website pricing navigation — 2026-12-04
+
+The shared desktop and mobile headers link to the Free Smart Reel and Lifetime
+comparison at `/#plans-heading`. The destination also accepts keyboard focus.
+Website lint, 41 website tests, and the production build passed. Chrome and
+WebKit verified the link on desktop, in the mobile menu, and with JavaScript disabled.
