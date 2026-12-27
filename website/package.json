@@ -30,7 +30,7 @@
     "fast-glob": "file:tools/next-lint-glob",
     "globals": "16.4.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.59.3"
+    "typescript-eslint": "8.77.0"
   },
   "overrides": {
     "@next/eslint-plugin-next": {
