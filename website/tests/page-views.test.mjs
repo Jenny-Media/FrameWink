@@ -40,6 +40,32 @@ test("only public production paths are counted once per navigation", (t) => {
   assert.equal(filter({ type: "event" }), null);
 });
 
+test("external paths are excluded while ordinary referrals count", t => {
+  const origin = "https://frame.jenny.media";
+  const scripts = [];
+  globalThis.window = { location: new URL(origin) };
+  globalThis.document = {
+    referrer: "https://search.example/inbox/123",
+    createElement: () => ({ dataset: {} }),
+    head: { appendChild: script => scripts.push(script) },
+  };
+  t.after(() => {
+    delete globalThis.window;
+    delete globalThis.document;
+  });
+  recordPage("/support");
+  recordPage("/privacy");
+  document.referrer = origin + ".example/private";
+  recordPage("/terms");
+  assert.equal(scripts.length, 0);
+  document.referrer = "https://search.example/";
+  recordPage("/");
+  document.referrer = origin + "/privacy";
+  recordPage("/support");
+  assert.equal(scripts.length, 1);
+  assert.deepEqual(window.vaq.slice(1).map(([, view]) => view.path), ["/", "/support"]);
+});
+
 test("the layout mounts analytics once and the setup links are visible in the page markup", async () => {
   const read = file => readFile(new URL("../app/" + file, import.meta.url), "utf8");
   const layout = await read("layout.tsx");

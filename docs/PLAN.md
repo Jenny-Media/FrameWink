@@ -3678,3 +3678,9 @@ verified mobile and desktop links and client navigation with a local analytics
 stub. The initial build flagged the existing Next.js version for an update.
 The CI build succeeded without dependency changes. Confirm live page views
 after deployment. Estimated active work for this site was about 20 minutes.
+
+The review follow-up excludes visits with an external referring path before
+loading the analytics client. Direct visits, origin-only referrals and internal
+navigation still count. Website tests (44) and lint passed. The production
+build passed on retry with the existing Next.js advisory. The follow-up took
+about five minutes for this site. Production delivery remains to be verified.

@@ -7,8 +7,12 @@ export function recordPage(path) {
   if (path === lastPath) return;
   lastPath = path;
   if (window.location.origin !== origin || !pages.has(path)) return;
-  // The SDK can read document.referrer separately from the page URL.
-  if (/[?#]/.test(document.referrer)) return;
+  // The SDK copies external referrers separately from the canonical page URL.
+  if (document.referrer) {
+    if (/[?#]/.test(document.referrer)) return;
+    const source = new URL(document.referrer);
+    if (source.origin !== origin && source.pathname !== "/") return;
+  }
 
   if (!window.va) {
     window.va = (...args) => (window.vaq ??= []).push(args);
