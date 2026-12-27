@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
+import { SiteAnalytics } from "./components/SiteAnalytics";
 import { themeInitialization } from "./theme";
 import "./globals.css";
 
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description:
     "Turn an iPad or iPhone into a calm, private photo frame. FrameWink never uploads your photos.",
   alternates: { canonical: "/" },
+  referrer: "strict-origin",
   applicationName: "FrameWink",
   category: "Photo & Video",
   keywords: [
@@ -65,6 +67,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         {children}
         <SiteFooter />
+        <SiteAnalytics />
       </body>
     </html>
   );

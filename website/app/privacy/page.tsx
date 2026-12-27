@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <main className="document-page" id="main-content" tabIndex={-1}>
       <header className="document-hero">
-        <p className="section-kicker">Effective September 30, 2026</p>
+        <p className="section-kicker">Updated December 27, 2026</p>
         <h1>Privacy Policy</h1>
         <p>FrameWink is provided by Jenny Media LLC and is designed to keep your photo experience on your device.</p>
       </header>
@@ -67,9 +67,10 @@ export default function PrivacyPage() {
         <section>
           <h2>This website</h2>
           <p>
-            This website does not use analytics, ads, tracking, contact forms, or marketing cookies.
-            Our hosting provider may process basic request information needed to load and protect the
-            site under its own privacy terms. If you contact us by email or GitHub, those services
+            We use Vercel Web Analytics to count visits to public pages without cookies.
+            The FrameWink app does not use this service. No photos or app activity are sent to it.
+            Vercel also processes requests to deliver and protect the site under its{" "}
+            <a href="https://vercel.com/legal/privacy-policy">privacy policy</a>. If you contact us by email or GitHub, those services
             handle your message under their own privacy terms.
           </p>
         </section>

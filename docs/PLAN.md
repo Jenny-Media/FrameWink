@@ -3665,3 +3665,16 @@ reaches the App Store link. The fragment also works with JavaScript disabled.
 Pricing now scrolls immediately so the mobile menu can collapse without sending
 the focused heading above the viewport. The local Chrome and WebKit checks passed
 at phone and desktop widths, including a delayed-script run from Support.
+
+### Website guide links and analytics — 2026-12-27
+
+Added the iPad setup guide and selector after the three setup steps. The four
+public web routes count page views through Vercel Web Analytics. Previews,
+TestFlight, unknown routes, queries and fragments stay out of the reports.
+The native app and its photos remain outside this integration.
+
+Website tests (43), lint and a production build passed. Chromium and WebKit
+verified mobile and desktop links and client navigation with a local analytics
+stub. The initial build flagged the existing Next.js version for an update.
+The CI build succeeded without dependency changes. Confirm live page views
+after deployment. Estimated active work for this site was about 20 minutes.
