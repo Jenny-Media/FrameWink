@@ -279,6 +279,14 @@ export default function Home() {
             </li>
           ))}
         </ol>
+        <div className="setup-links">
+          <a className="text-link" href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/">
+            Set up an old iPad as a photo frame <span aria-hidden="true">→</span>
+          </a>
+          <a className="text-link" href="https://jenny.media/en/apps/tools/ipad-photo-frame-selector/">
+            Find a setup for your iPad <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </section>
 
       <section className="plans-section" aria-labelledby="plans-heading">

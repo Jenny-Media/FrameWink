@@ -411,7 +411,10 @@ date; do not silently rewrite historical decisions during implementation.
 - **Decision:** Keep the public FrameWink website in this repository under
   `website/`, deploy that directory as a separate Vercel project, and use
   `https://frame.jenny.media` as its canonical origin. Keep the site static and
-  free of accounts, forms, analytics, advertising, and tracking. Configure
+  free of accounts, forms, advertising, and tracking cookies. Since December
+  27, 2026, allow Vercel Web Analytics for public website page views only.
+  Exclude TestFlight, previews, query strings, and fragments. The native app
+  remains free of analytics. Configure
   Vercel to deploy only website-relevant changes and Xcode Cloud to ignore
   website-only changes.
 - **Reason:** Product, privacy, support, and release language should evolve from

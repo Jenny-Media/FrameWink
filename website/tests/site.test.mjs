@@ -125,7 +125,7 @@ test("describes the paid album boundary and foreground behavior precisely", asyn
   assert.doesNotMatch(privacy, /give FrameWink access to one album|reads photos only from the album/);
 });
 
-test("ships without analytics, advertising, or starter preview code", async () => {
+test("excludes advertising, third-party trackers and starter preview code", async () => {
   const [packageJson, home, layout] = await Promise.all([
     source("package.json"),
     source("app/page.tsx"),

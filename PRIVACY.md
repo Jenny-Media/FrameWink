@@ -1,6 +1,6 @@
 # FrameWink Privacy Policy
 
-Effective: September 30, 2026
+Updated December 27, 2026
 
 FrameWink is provided by Jenny Media LLC. FrameWink is designed to process
 photos locally on the device. The app has no Jenny Media LLC account or server
@@ -43,8 +43,9 @@ through FrameWink. Apple's processing is governed by Apple's privacy policy.
 
 The public FrameWink website at
 [frame.jenny.media](https://frame.jenny.media) is a static product and support
-site. Jenny Media LLC does not place analytics, advertising pixels, tracking
-scripts, contact forms, or marketing cookies on it. Vercel hosts the website
+site. We use Vercel Web Analytics to count visits to public pages without
+cookies. The FrameWink app does not use this service. No photos or app
+activity are sent to it. Vercel hosts the website
 and may process ordinary request information, such as an IP address and browser
 details, to deliver and secure the site under Vercel's own privacy terms.
 

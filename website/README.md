@@ -44,8 +44,11 @@ implements only the API used by 16.4.2. Remove the override, direct development
 dependency and adapter once the upstream plugin no longer needs the vulnerable
 chain, then rerun the clean install, tests, lint, build and audit checks.
 
-The site intentionally has no account, contact form, product analytics,
-advertising, tracking scripts, or marketing cookies. Support is provided by
+The site counts public page views with Vercel Web Analytics on the production
+domain. The pathname hook handles navigation. Leave automatic tracking disabled
+to avoid double counts and keep the public route list aligned with the sitemap.
+The beta page and previews are excluded. This is independent of the native app.
+There are no accounts, contact forms, ads or marketing cookies. Support is provided by
 email and the repository's public issue tracker.
 
 FrameWink is available on the App Store at

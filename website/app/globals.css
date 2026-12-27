@@ -577,6 +577,20 @@ h1 {
 
 .text-link.light { color: white; }
 
+.setup-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 32px;
+  margin-top: 32px;
+}
+
+.setup-links .text-link {
+  margin-top: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .showcase {
   align-items: center;
   background: var(--showcase-surface);
