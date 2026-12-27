@@ -3684,3 +3684,19 @@ loading the analytics client. Direct visits, origin-only referrals and internal
 navigation still count. Website tests (44) and lint passed. The production
 build passed on retry with the existing Next.js advisory. The follow-up took
 about five minutes for this site. Production delivery remains to be verified.
+
+### Website dependency upgrade — 2026-12-27
+
+Upgraded Next.js and its lint plugin from 16.4.2 to 16.5.3. The plugin still
+calls `globSync` for project roots, so the local adapter remains in place.
+Updated the development-only TypeScript ESLint packages and related lockfile
+entries to clear the remaining audit findings. React, website content, and
+native app code are unchanged.
+
+On Node 24.16.0, a clean install passed all 44 website tests, lint, and the
+production build. Both full and production-only audits reported zero findings.
+Chromium and WebKit at 390 and 1440 pixels verified the public routes, images,
+guide links, themes, menu, pricing navigation, and page views with an intercepted
+analytics client. The beta and missing pages stayed out of analytics. The
+production deployment remains on the previous version pending review and merge.
+Estimated active work was seven minutes.

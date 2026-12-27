@@ -18,6 +18,7 @@ npm test
 npm run lint
 npm run build
 npm audit
+npm audit --omit=dev
 ```
 
 Use Node.js 24, matching the deployment configuration. `npm ci` must reproduce
@@ -25,10 +26,9 @@ the checked-in lockfile before running these checks.
 
 ### Security dependencies
 
-Next.js and its ESLint plugin are pinned together at 16.4.2. The lockfile also
-updates the affected image-processing, source-map, YAML and brace-expansion
-packages. Full and production-only `npm audit` checks should both report no
-known vulnerabilities.
+Next.js and its ESLint plugin are pinned together at 16.5.3. Update both pins
+and regenerate the lockfile together. Full and production-only `npm audit`
+checks should both report no known vulnerabilities.
 
 The pinned Next lint plugin still requires `fast-glob`, whose `braces` dependency
 has an [unpatched recursion advisory](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm).
@@ -40,7 +40,7 @@ The compatibility tests exercise the actual plugin helper and its link/image
 rules with literal, wildcard, array, brace and extglob roots.
 
 Recheck this adapter whenever upgrading the lint plugin: it intentionally
-implements only the API used by 16.4.2. Remove the override, direct development
+implements only the API used by 16.5.3. Remove the override, direct development
 dependency and adapter once the upstream plugin no longer needs the vulnerable
 chain, then rerun the clean install, tests, lint, build and audit checks.
 
