@@ -38,6 +38,13 @@ export default function SupportPage() {
       <section className="help-grid" aria-labelledby="quick-help-heading">
         <h2 id="quick-help-heading">Quick help</h2>
         <div>
+          <article>
+            <h3>How do I use an old iPad as a photo frame?</h3>
+            <p>
+              For one album, <a href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos">start a slideshow in Apple Photos</a>.
+              {" "}If you want new photos to appear automatically, <a href="https://jenny.media/en/apps/tools/ipad-photo-frame-selector/">choose a setup for your iPad</a>.
+            </p>
+          </article>
           {helpItems.map(([title, body]) => (
             <article key={title}>
               <h3>{title}</h3>
