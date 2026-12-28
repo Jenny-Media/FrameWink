@@ -3708,5 +3708,8 @@ instructions and a link to the iPad setup selector. On Node 24.16.0, the
 website passed `npm test` (45 tests), `npm run lint` and `npm run build`.
 Chromium and WebKit rendered both links in the local production build at
 mobile and desktop widths. Both destinations and the slideshow section
-were verified against the live guide pages. This website-only change awaits
-review. No native app behavior changed. Estimated active work was five minutes.
+were verified against the live guide pages. After review, changed the link
+to “start a slideshow” because repeat controls vary by iPadOS version. The
+regression test caught the old wording. The website checks passed again,
+including keyboard and touch navigation to the guide. No native app behavior
+changed. Estimated active work was seven minutes.

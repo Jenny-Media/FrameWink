@@ -41,7 +41,7 @@ export default function SupportPage() {
           <article>
             <h3>How do I use an old iPad as a photo frame?</h3>
             <p>
-              For one album, <a href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos">loop a slideshow in Apple Photos</a>.
+              For one album, <a href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos">start a slideshow in Apple Photos</a>.
               {" "}If you want new photos to appear automatically, <a href="https://jenny.media/en/apps/tools/ipad-photo-frame-selector/">choose a setup for your iPad</a>.
             </p>
           </article>

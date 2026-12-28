@@ -11,7 +11,7 @@ async function source(path) {
 test("iPad quick help pairs the Photos walkthrough with the setup selector", async () => {
   const support = await source("app/support/page.tsx");
   const answer = support.split('aria-labelledby="quick-help-heading"')[1].split("</article>")[0];
-  assert.ok(answer.includes('href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos"'));
+  assert.ok(answer.includes('href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos">start a slideshow in Apple Photos</a>'));
   assert.ok(answer.includes('href="https://jenny.media/en/apps/tools/ipad-photo-frame-selector/"'));
 });
 
