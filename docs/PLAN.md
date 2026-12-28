@@ -3700,3 +3700,13 @@ guide links, themes, menu, pricing navigation, and page views with an intercepte
 analytics client. The beta and missing pages stayed out of analytics. The
 production deployment remains on the previous version pending review and merge.
 Estimated active work was seven minutes.
+
+### Support links for iPad setup — 2026-12-27
+
+Added a Quick help answer with a direct link to the Apple Photos slideshow
+instructions and a link to the iPad setup selector. On Node 24.16.0, the
+website passed `npm test` (45 tests), `npm run lint` and `npm run build`.
+Chromium and WebKit rendered both links in the local production build at
+mobile and desktop widths. Both destinations and the slideshow section
+were verified against the live guide pages. This website-only change awaits
+review. No native app behavior changed. Estimated active work was five minutes.

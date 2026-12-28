@@ -8,6 +8,13 @@ async function source(path) {
   return readFile(new URL(path, root), "utf8");
 }
 
+test("iPad quick help pairs the Photos walkthrough with the setup selector", async () => {
+  const support = await source("app/support/page.tsx");
+  const answer = support.split('aria-labelledby="quick-help-heading"')[1].split("</article>")[0];
+  assert.ok(answer.includes('href="https://jenny.media/en/apps/guides/turn-old-ipad-into-private-photo-frame/#start-with-apple-photos"'));
+  assert.ok(answer.includes('href="https://jenny.media/en/apps/tools/ipad-photo-frame-selector/"'));
+});
+
 test("publishes every required public route", async () => {
   await Promise.all([
     access(new URL("app/page.tsx", root)),
